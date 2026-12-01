@@ -3,11 +3,332 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="라온창의과학 메인 페이지">
-<title>라온창의과학 | 메인페이지</title>
+<meta name="description" content="마들역 라온창의과학 중등 내신과학 수업과 영재교육원·발명대회·과학탐구 과정 안내">
+<title>라온창의과학 | 마들역 중등 내신과학</title>
 <link rel="icon" href="assets/favicon.svg">
 <link rel="stylesheet" href="assets/style.css">
-<script defer src="assets/script.js"></script>
+<style>
+/* Homepage */
+:root {scroll-padding-top: 85px}
+.raon-hero,.raon-inquiry,.raon-programs {font-family:"Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif; word-break:keep-all}
+.raon-hero {background:radial-gradient(ellipse at 96% 0%,#d8e9fb,transparent 56%),linear-gradient(125deg,#f8fbff,#edf4fd);border-bottom:1px solid #dce8f5;padding:70px 0 65px}
+.raon-hero-grid {display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.raon-label {display:flex;align-items:center;gap:9px;color:#154e95;font-size:15px;font-weight:800;margin:0 0 12px}
+.raon-label span {width:8px;height:8px;border-radius:50%;background:#e58a19}
+.raon-intro h1 {color:#0b2d5b;font-size:clamp(44px,5.4vw,77px);letter-spacing:-.075em;line-height:1.09;margin:0 0 23px}
+.raon-lead {font-size:clamp(17px,2.12vw,27px);line-height:1.5;font-weight:800;letter-spacing:-.052em;color:#173b66;margin:0 0 14px}
+.raon-copy {font-size:15px;line-height:1.8;color:#445b73;margin:0}
+.raon-actions {display:flex;flex-wrap:wrap;gap:9px;margin-top:26px}
+.raon-btn {display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 16px;border-radius:9px;font-size:14px;font-weight:800;text-decoration:none;border:1px solid transparent}
+.raon-primary {background:#103e7e;color:white}
+.raon-outline,.raon-phone {background:white;color:#143e73;border-color:#c6d9ed}
+.raon-results {background:linear-gradient(125deg,#0b2c59,#123e78);color:#fff;border-radius:23px;padding:29px 32px;box-shadow:0 17px 35px #133c7321}
+.results-term {font-size:14px;letter-spacing:.015em;font-weight:700;color:#c8dfff;margin:0 0 5px}
+.raon-results h2 {font-size:clamp(20px,2vw,26px);letter-spacing:-.055em;line-height:1.35;margin:0}
+.raon-scores {display:grid;grid-template-columns:repeat(2,1fr);margin:21px 0 14px;border-bottom:1px solid #ffffff3b;padding-bottom:17px}
+.raon-scores div+div {padding-left:25px;border-left:1px solid #ffffff3b}
+.raon-scores dt {font-size:14px;font-weight:800;color:#e4eeff}
+.raon-scores dd {margin:1px 0 0;font-size:clamp(53px,5.9vw,83px);line-height:1;font-weight:800;letter-spacing:-.06em;color:#ffbb63;font-variant-numeric:tabular-nums}
+.raon-scores div+div dd {color:#fff}
+.raon-scores small {font-size:20px;letter-spacing:0;margin-left:4px}
+.schools-title {margin:0 0 8px;color:#d3e5fb;font-size:13px}
+.raon-schools {list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.raon-schools li {border:1px solid #ffffff35;border-radius:7px;padding:6px 4px;text-align:center;font-size:13px;white-space:nowrap}
+.raon-schools strong {margin-left:2px}
+.raon-inquiry {background:#fff;padding:24px 0 28px}
+.raon-inquiry-inner {display:flex;justify-content:space-between;align-items:center;gap:16px;padding:21px 26px;background:#eef5fd;border:1px solid #dfeaf7;border-radius:14px}
+.raon-inquiry h2,.raon-section-head h2 {color:#0e3060;letter-spacing:-.055em;margin:0;line-height:1.3}
+.raon-inquiry h2 {font-size:21px}
+.raon-inquiry p {margin:5px 0 0;font-size:14px;color:#405875}
+.inquiry-divider {margin:0 6px;color:#768ca8}
+.raon-phone {flex:none;font-size:17px;min-height:46px;white-space:nowrap}
+.raon-programs {background:#f7f9fc;padding:35px 0 38px;border-top:1px solid #e7edf5}
+.raon-section-head {display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:18px}
+.raon-section-head h2 {font-size:clamp(24px,3vw,34px)}
+.raon-section-head a,.raon-card-grid a,.raon-other a {color:#154983;font-size:14px;font-weight:800}
+.raon-card-grid {display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.raon-card-grid article {background:#fff;border:1px solid #dde7f2;border-top:3px solid #2d629c;border-radius:12px;padding:18px 20px;display:flex;flex-direction:column;align-items:flex-start}
+.raon-card-grid article:nth-child(2) {border-top-color:#d08023}
+.raon-card-grid h3 {font-size:20px;letter-spacing:-.045em;margin:0;color:#12345f}
+.raon-card-grid p {font-size:14px;line-height:1.65;color:#4d627b;margin:6px 0 12px}
+.raon-card-grid a {margin-top:auto}
+.raon-other {display:flex;gap:20px;margin-top:16px}
+.raon-btn:hover,.raon-btn:focus-visible {box-shadow:0 0 0 3px #80adf36b}
+.map-wrap {background:#eaf1f8}
+.mobile-drawer:not(.open) {visibility:hidden;box-shadow:none}
+.map-wrap details {height:100%}
+.map-wrap summary {display:grid;place-content:center;justify-items:center;gap:9px;min-height:100%;padding:36px 20px;text-align:center;list-style:none;cursor:pointer;background:radial-gradient(ellipse at 50% 40%,#f7fbff,#deebf8);color:#153c6e}
+.map-wrap summary::-webkit-details-marker {display:none}
+.map-wrap summary strong {font-size:clamp(21px,3vw,32px);letter-spacing:-.04em}
+.map-wrap summary span {font-size:14px}
+.map-wrap .map-route {font-weight:800;color:#3e6314;background:#e8f4d7;padding:5px 11px;border-radius:99px}
+.map-wrap details[open] summary {min-height:0;padding:12px}
+.map-wrap details[open] .map-context {display:none}
+@media(min-width:901px){
+.raon-programs {padding:49px 0 54px}
+.raon-card-grid article {min-height:225px;padding:22px 24px}
+}
+@media(max-width:900px){
+.raon-hero-grid {gap:23px}
+.raon-results {padding:24px}
+.raon-schools {grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:660px){
+.raon-hero {padding:34px 0 26px}
+.raon-hero-grid,.raon-card-grid {grid-template-columns:1fr}
+.raon-hero-grid {gap:24px}
+.raon-intro h1 {margin-bottom:14px}
+.raon-lead {font-size:20px;margin-bottom:11px}
+.raon-copy {font-size:14px}
+.desktop-break {display:none}
+.raon-actions {margin-top:16px}
+.raon-results {border-radius:16px;padding:19px}
+.raon-scores {margin-top:13px;padding-bottom:12px}
+.raon-scores dd {font-size:57px}
+.raon-schools {grid-template-columns:repeat(4,1fr)}
+.raon-schools li {font-size:11px}
+.raon-inquiry {padding:16px 0 19px}
+.raon-inquiry-inner {align-items:flex-start;flex-direction:column;padding:16px;gap:10px}
+.raon-inquiry p {line-height:1.65}
+.inquiry-divider {display:block;font-size:0;margin:0}
+.raon-programs {padding:26px 0}
+.raon-section-head {flex-wrap:wrap}
+.raon-card-grid {gap:9px}
+.raon-card-grid article {padding:13px 15px}
+.raon-card-grid p {margin:4px 0 8px}
+}
+/* Main image and course photography */
+.raon-hero {padding:34px 0 26px;background:linear-gradient(180deg,#edf5fd,#f7fbff)}
+.raon-hero-grid {grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:23px 36px}
+.raon-intro {padding:22px 0 22px 2px}
+.raon-main-art {margin:0;min-width:0;align-self:stretch;position:relative;border-radius:23px;overflow:hidden;background:#e0eefb;border:1px solid #d4e5f6}
+.raon-main-art img {width:100%;height:100%;min-height:305px;position:absolute;inset:0;object-fit:cover;object-position:92% center}
+.raon-results {grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:22px;padding:21px 25px;border-radius:16px}
+.raon-scores {margin:0;padding:0;border-bottom:0}
+.raon-scores dd {font-size:53px}
+.raon-scores div+div {padding-left:16px}
+.raon-schools {grid-template-columns:repeat(2,1fr)}
+.raon-card-grid article {padding:0;overflow:hidden;border-top-width:1px}
+.raon-card-image {width:100%;height:auto;display:block;aspect-ratio:2.15;object-fit:cover;object-position:center 43%}
+.raon-card-body {padding:18px 21px 20px;display:flex;flex-direction:column;align-items:flex-start;flex:1}
+.raon-card-body a {margin-top:auto}
+.raon-section-head {align-items:end}
+.raon-section-head p {margin:4px 0 0;color:#4d627b;font-size:13px}
+@media(max-width:900px){
+.raon-hero-grid {gap:17px 20px}
+.raon-results {gap:16px;padding:17px 19px}
+.raon-main-art img {min-height:265px}
+}
+@media(max-width:660px){
+.raon-hero {padding:24px 0 20px}
+.raon-hero-grid {grid-template-columns:1fr;gap:15px}
+.raon-intro {padding:0}
+.raon-main-art img {position:static;min-height:0;height:auto;aspect-ratio:2.05;object-position:92% 58%}
+.raon-main-art {border-radius:15px;order:2}
+.raon-results {display:block;padding:17px}
+.raon-scores {margin:10px 0 0}
+.raon-scores dd {font-size:49px}
+.raon-schools {grid-template-columns:repeat(4,1fr)}
+.raon-card-grid {gap:10px}
+.raon-card-grid article {display:grid;grid-template-columns:minmax(88px,30%) minmax(0,1fr);min-height:112px}
+.raon-card-image {height:100%;min-height:112px;aspect-ratio:auto;object-position:center}
+.raon-card-body {padding:10px 12px 11px}
+.raon-card-body h3 {font-size:18px}
+.raon-card-body p {font-size:13px}
+}
+/* Homepage typography and spacing */
+.site-header {background:#142d40;box-shadow:none}
+.header-inner {gap:20px}
+.brand,.desktop-nav a {font-weight:700}
+.desktop-nav a {font-size:14px}
+.desktop-nav a.active {background:#ffffff12}
+.desktop-nav .contact-link {background:transparent;color:#fff;border:1px solid #ffffff66;box-shadow:none}
+.raon-hero {background:#f6f5f1;border:0;padding:50px 0 0}
+.raon-hero-grid {gap:32px 54px}
+.raon-label {color:#556c71;font-size:14px;font-weight:700;margin-bottom:14px}
+.raon-label span {background:#53786f;width:6px;height:6px}
+.raon-intro h1 {color:#142d40;font-size:clamp(45px,5.1vw,73px);letter-spacing:-.075em;margin-bottom:20px}
+.raon-lead {color:#233f4a;font-size:clamp(18px,1.8vw,25px);font-weight:700;letter-spacing:-.05em}
+.raon-copy {color:#4f6268;font-size:15px}
+.raon-grade {color:#3e655c;font-size:14px;font-weight:700;margin:18px 0 0}
+.raon-actions {margin-top:13px}
+.raon-btn {border-radius:6px;font-weight:700}
+.raon-primary {background:#17394a;color:#fff}
+.raon-outline,.raon-phone {color:#17394a;border-color:#bccbcb;background:transparent}
+.raon-main-art {min-height:350px;background:#e8e3d8;border:0;border-radius:9px}
+.raon-main-art img {min-height:0;object-position:center 48%}
+.raon-main-art figcaption {position:absolute;right:10px;bottom:10px;padding:4px 8px;border-radius:4px;background:#142d40e8;color:#fff;font-size:11px}
+.raon-results {background:#fff;color:#142d40;box-shadow:none;border:1px solid #dce2de;border-radius:8px;padding:22px 28px}
+.results-term,.raon-scores dt {color:#4b6567}
+.raon-results h2 {font-weight:700}
+.raon-scores dd,.raon-scores div+div dd {color:#17394a}
+.raon-scores div+div {border-left-color:#dce2de}
+.raon-inquiry {background:#f6f5f1;padding:14px 0 34px}
+.raon-inquiry-inner {background:transparent;border:0;border-radius:0;padding:10px 0}
+.raon-inquiry h2,.raon-section-head h2 {color:#142d40}
+.raon-programs {background:#fff;border-color:#e2e7e2;padding:39px 0 45px}
+.raon-section-head {margin-bottom:22px}
+.raon-card-grid {gap:22px}
+.raon-card-grid article,.raon-card-grid article:nth-child(2) {border:1px solid #dce2de;border-radius:8px}
+.raon-card-grid h3,.raon-section-head a,.raon-card-grid a,.raon-other a {color:#234c4b}
+.raon-card-image {filter:saturate(.82)}
+.raon-card-grid article {position:relative;transition:border-color .18s,background-color .18s}
+.raon-card-grid article:hover,.raon-card-grid article:focus-within {border-color:#52766e;background:#f7faf8}
+.raon-card-grid a.raon-course-link {display:inline-flex;align-items:center;justify-content:space-between;gap:14px;min-height:44px;padding:8px 13px;border-radius:5px;background:#17394a;color:#fff;text-decoration:none;line-height:1.3}
+.raon-course-link::after {content:"";position:absolute;inset:0;border-radius:inherit}
+.raon-course-link:focus-visible {outline:2px solid #17394a;outline-offset:3px}
+.raon-card-grid a.raon-course-link:hover {background:#245568}
+.location-section {background:#f6f5f1}
+.location-card {border-radius:10px;box-shadow:none}
+.location-info .contact-icon {display:none}
+.location-info .btn {border-radius:6px}
+.location-info .btn-naver {background:#276447}
+.map-wrap summary {background:#e8efea}
+.map-wrap .map-route {background:#f7faf7;color:#345a4f}
+@media(max-width:900px){
+.raon-hero-grid {gap:19px 25px}
+.raon-main-art {min-height:300px}
+}
+@media(max-width:660px){
+.raon-hero {padding:25px 0 0}
+.raon-hero-grid {gap:15px}
+.raon-label {margin-bottom:8px}
+.raon-intro h1 {margin-bottom:12px}
+.raon-grade {margin-top:12px}
+.raon-main-art {min-height:0;border-radius:8px;order:0}
+.raon-main-art img {display:block;aspect-ratio:2.2;object-position:center 49%}
+.raon-results {padding:15px 17px}
+.raon-scores dd {font-size:44px}
+.raon-inquiry {padding:9px 0 18px}
+.raon-programs {padding:24px 0}
+.raon-card-grid {gap:10px}
+.map-wrap {min-height:0}
+.map-wrap summary {padding:16px}
+.map-wrap summary .map-context {display:none}
+}
+/* Orange accents mark the main actions. */
+:root {
+  --raon-accent:#ff7800;
+  --raon-accent-hover:#ff9833;
+  --raon-accent-ink:#151b2e;
+}
+.raon-label span {background:#d96c24}
+.desktop-nav .contact-link {background:var(--raon-accent);color:var(--raon-accent-ink);border-color:transparent}
+.desktop-nav .contact-link:hover,.desktop-nav .contact-link:focus-visible {background:var(--raon-accent-hover);color:var(--raon-accent-ink)}
+.raon-actions .raon-primary,.raon-card-grid a.raon-course-link {
+  background:var(--raon-accent);color:var(--raon-accent-ink);border:1px solid #d7792b
+}
+.raon-actions .raon-primary:hover,.raon-actions .raon-primary:focus-visible,
+.raon-card-grid a.raon-course-link:hover,.raon-card-grid a.raon-course-link:focus-visible {
+  background:var(--raon-accent-hover);color:var(--raon-accent-ink)
+}
+.raon-card-grid article:hover,.raon-card-grid article:focus-within {border-color:#b65f24;background:#fff9f2}
+.raon-phone {background:#fff0df;color:#73340d;border-color:#db985d}
+.mobile-bottom a[href^="tel:"] {color:#87400f;background:#fff1e1;border-radius:7px}
+/* Carry the palette through the hero, results, and course panels. */
+.site-header {background:#09275c}
+.raon-hero {
+  background:linear-gradient(117deg,#fff 0 62%,#ff7900 62% 100%);
+  padding-top:52px;
+}
+.raon-hero-grid {column-gap:63px}
+.raon-label {color:#a63c00}
+.raon-label span {width:19px;height:3px;border-radius:3px;background:#ff7900}
+.raon-intro h1 {color:#09275c}
+.raon-main-art {border-radius:12px;box-shadow:9px 9px 0 #09275c}
+.raon-main-art figcaption {background:#09275c}
+.raon-results {
+  color:#fff;background:#09275c;
+  border-color:transparent;box-shadow:0 10px 24px #09275c21
+}
+.raon-results .results-term,.raon-results .raon-scores dt {color:#d4e4ec}
+.raon-results .raon-scores dd {color:#ff8a16}
+.raon-results .raon-scores div+div dd {color:#fff}
+.raon-results .raon-scores div+div {border-left-color:#ffffff46}
+.raon-inquiry {background:#f0f4ff}
+.raon-inquiry-inner {padding:15px 0;border-bottom:2px solid #ff7900}
+.raon-phone,.mobile-bottom a[href^="tel:"] {background:var(--raon-accent);color:var(--raon-accent-ink)}
+.raon-actions .raon-primary,.raon-card-grid a.raon-course-link {
+  border-color:#b84c00;box-shadow:0 2px 0 #b84c0066
+}
+.raon-actions .raon-primary:focus-visible,.raon-course-link:focus-visible {
+  outline:2px solid #142d40;outline-offset:4px
+}
+.raon-programs {background:#fff}
+.raon-section-head h2::before {
+  content:"";display:block;width:34px;height:3px;margin-bottom:10px;
+  background:#ff7900;border-radius:3px
+}
+.raon-card-grid article,.raon-card-grid article:nth-child(2) {
+  background:#fff;border-color:#d7e0f3;box-shadow:0 5px 16px #09275c12
+}
+.raon-card-grid article:hover,.raon-card-grid article:focus-within {background:#fff5e8;border-color:#b65f24}
+.raon-card-grid h3,.raon-section-head h2,.raon-section-head a,.raon-other a {color:#09275c}
+.raon-card-image {filter:none}
+@media(max-width:900px){
+  .raon-hero-grid {column-gap:31px}
+  .raon-main-art {box-shadow:6px 6px 0 #09275c}
+}
+@media(max-width:660px){
+  .raon-hero {
+    padding-top:26px;
+    background:linear-gradient(180deg,#fff 0,#fff 55%,#ff7900 55%,#ff7900 100%);
+  }
+  .raon-main-art {margin:0 5px 4px 0;border-radius:8px}
+  .raon-inquiry-inner {padding:8px 0 14px}
+  .raon-section-head h2::before {margin-bottom:7px}
+}
+</style>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const btn = document.querySelector(".menu-btn");
+  const drawer = document.querySelector(".mobile-drawer");
+  const backdrop = document.querySelector(".drawer-backdrop");
+  const close = document.querySelector(".close-btn");
+  const closeDrawer = () => {
+    drawer?.classList.remove("open");
+    backdrop?.classList.remove("open");
+    btn?.setAttribute("aria-expanded","false");
+    document.body.style.overflow = "";
+  };
+  const openDrawer = () => {
+    drawer?.classList.add("open");
+    backdrop?.classList.add("open");
+    btn?.setAttribute("aria-expanded","true");
+    document.body.style.overflow = "hidden";
+  };
+  btn?.addEventListener("click", openDrawer);
+  close?.addEventListener("click", closeDrawer);
+  backdrop?.addEventListener("click", closeDrawer);
+  document.querySelectorAll(".drawer-nav a").forEach(a => a.addEventListener("click", closeDrawer));
+  if ("IntersectionObserver" in window) {
+    const obs = new IntersectionObserver(entries => entries.forEach(e => {
+      if(e.isIntersecting){e.target.classList.add("show");obs.unobserve(e.target);}
+    }), {threshold:.12});
+    document.querySelectorAll(".reveal").forEach(el => obs.observe(el));
+  } else {
+    document.querySelectorAll(".reveal").forEach(el => el.classList.add("show"));
+  }
+  document.querySelectorAll("[data-year]").forEach(el => el.textContent = new Date().getFullYear());
+});
+
+document.addEventListener("DOMContentLoaded", () => {
+  const menu = document.querySelector(".menu-btn");
+  const close = document.querySelector(".close-btn");
+  menu.addEventListener("click", () => close.focus());
+  close.addEventListener("click", () => menu.focus());
+  document.addEventListener("keydown", event => {
+    if (event.key === "Escape" && menu.getAttribute("aria-expanded") === "true") close.click();
+  });
+  if (window.location.protocol === "file:") {
+    const liveSite = "https://only6640-hash.github.io/school-guardian-quiz/academy/";
+    document.querySelectorAll('a[href$=".html"]').forEach(link => {
+      const path = link.getAttribute("href");
+      if (path !== "index.html") link.href = new URL(path, liveSite).href;
+    });
+  }
+});
+</script>
 </head>
 <body>
 <a class="skip" href="#main">본문 바로가기</a>
@@ -16,7 +337,7 @@
   <div class="container header-inner">
     <a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span>라온창의과학</span></a>
     <nav class="desktop-nav" aria-label="주요 메뉴">
-      <a class="active" href="index.html">홈</a>
+      <a class="active" aria-current="page" href="index.html">홈</a>
       <a href="#programs">교육과정</a>
       <a href="achievements.html">학생활동</a>
       <a href="admissions.html">입시정보</a>
@@ -51,145 +372,60 @@
 </aside>
 
 <main id="main">
-  <section class="hero">
+  <section class="raon-hero" aria-labelledby="main-title">
+    <div class="container raon-hero-grid">
+      <div class="raon-intro">
+        <p class="raon-label"><span></span> 마들역 라온창의과학</p>
+        <h1 id="main-title">중등 내신과학</h1>
+        <p class="raon-lead">과학은 평소에 정리하고,<br>시험 기간에는 다른 과목 공부 시간을 확보합니다.</p>
+        <p class="raon-copy">학교 진도에 맞춰 개념을 정리하고 문제에 적용합니다.<br class="desktop-break"> 시험 전에는 틀렸던 문제와 헷갈리는 개념을 다시 점검합니다.</p>
+        <p class="raon-grade">예비중1 · 중1 · 중2</p>
+        <div class="raon-actions">
+          <a href="consulting.html" class="raon-btn raon-primary">수업 상담 문의 <span aria-hidden="true">↗</span></a>
+          <a href="school.html" class="raon-btn raon-outline">내신과학 수업 보기 <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <figure class="raon-main-art">
+        <img src="assets/teach-real-4.png" width="1448" height="1086" alt="과학 문제 풀이를 함께 살펴보는 학생과 선생님"><figcaption>수업 이미지 예시</figcaption>
+      </figure>
+      <section class="raon-results" aria-labelledby="results-title">
+        <div>
+        <p class="results-term">2026년 2학기 중간고사</p>
+        <h2 id="results-title">라온 재원 중학생 과학 성적</h2>
+        </div>
+        <dl class="raon-scores">
+          <div><dt>과학 100점</dt><dd>11<small>명</small></dd></div>
+          <div><dt>과학 90점대</dt><dd>6<small>명</small></dd></div>
+        </dl>
+      </section>
+    </div>
+  </section>
+  <section class="raon-inquiry" aria-labelledby="inquiry-title">
     <div class="container">
-      <div class="hero-shell reveal">
-        <div class="hero-grid">
-          <div>
-            <p class="eyebrow">생각하는 힘을 키우는</p>
-            <h1 class="hero-title">과학의 즐거움,<br><span class="orange">라온</span>창의과학</h1>
-            <p class="hero-desc">초·중등 과학부터 발명, 전람회, 영재교육원, 내신·입시까지 과학의 모든 길을 함께합니다.</p>
-            <div class="hero-actions">
-              <a class="btn btn-primary" href="#programs">교육과정 자세히 보기</a>
-              <a class="btn btn-orange" href="consulting.html">상담 신청하기</a>
-            </div>
-          </div>
-          <div class="hero-art">
-            <img src="assets/hero-detailed.png" alt="현미경과 플라스크를 들고 과학 활동을 하는 학생과 교사의 상세 일러스트">
-          </div>
-        </div>
-        <div class="hero-dots" aria-hidden="true">
-          <span></span><span class="active"></span><span></span>
-        </div>
+      <div class="raon-inquiry-inner">
+        <div><h2 id="inquiry-title">중등 내신과학 수업 문의</h2><p>예비중1 · 중1 · 중2 <span class="inquiry-divider">|</span> 수업 시간표는 아직 확정되지 않았습니다.</p></div>
+        <a class="raon-btn raon-phone" href="tel:01079189444"><span aria-hidden="true">☎</span> 010-7918-9444</a>
       </div>
     </div>
   </section>
-
-  <section class="section" id="programs">
+  <section class="raon-programs" id="programs" aria-labelledby="program-title">
     <div class="container">
-      <div class="panel reveal">
-        <h2 class="panel-title">라온창의과학 교육과정 한눈에 보기</h2>
-        <div class="program-grid">
-          <article class="program-card">
-            <div class="icon-circle">🔬</div>
-            <h3>초·중등 과학</h3>
-            <p>개념 이해부터 실험·탐구 중심 수업으로 과학적 사고력과 문제 해결력을 키워줍니다.</p>
-            <a class="more-link" href="science.html">더보기 ›</a>
-          </article>
-          <article class="program-card">
-            <div class="icon-circle">💡</div>
-            <h3>발명대회</h3>
-            <p>아이디어 발상부터 설계·제작·발표까지 발명 전 과정을 체계적으로 지도합니다.</p>
-            <a class="more-link" href="invention.html">더보기 ›</a>
-          </article>
-          <article class="program-card">
-            <div class="icon-circle">🧪</div>
-            <h3>과학전람회</h3>
-            <p>주제 선정부터 탐구·실험·보고서 작성, 발표까지 전 과정을 완벽하게 준비합니다.</p>
-            <a class="more-link" href="fair.html">더보기 ›</a>
-          </article>
-          <article class="program-card">
-            <div class="icon-circle">🎓</div>
-            <h3>영재교육원</h3>
-            <p>영재교육원 대비를 위한 심화 학습과 창의적 문제 해결 능력을 키워줍니다.</p>
-            <a class="more-link" href="gifted.html">더보기 ›</a>
-          </article>
-          <article class="program-card">
-            <div class="icon-circle">📘</div>
-            <h3>내신과학</h3>
-            <p>학교 내신 완벽 대비! 개념 정리와 문제 풀이로 성적을 올려드립니다.</p>
-            <a class="more-link" href="school.html">더보기 ›</a>
-          </article>
-          <article class="program-card">
-            <div class="icon-circle">🎯</div>
-            <h3>입시과학</h3>
-            <p>고등 입시를 위한 심화 과학 학습과 논리 전개 능력을 강화합니다.</p>
-            <a class="more-link" href="admissions.html">더보기 ›</a>
-          </article>
-          <article class="program-card">
-            <div class="icon-circle">💬</div>
-            <h3>입시상담</h3>
-            <p>1:1 맞춤 상담으로 학생에게 맞는 진로와 입시 전략을 설계합니다.</p>
-            <a class="more-link" href="consulting.html">더보기 ›</a>
-          </article>
-          <article class="program-card target-card">
-            <div class="target-label">교육 대상</div>
-            <div class="target-grade">초3 ~ 중3</div>
-            <p>학생의 수준과 목표에 맞춘 체계적인 맞춤 교육을 진행합니다.</p>
-            <div class="target-icon">👥</div>
-          </article>
-        </div>
+      <div class="raon-section-head"><div><h2 id="program-title">영재교육·발명·과학탐구</h2><p>아래 사진은 수업 이미지 예시입니다.</p></div><a href="achievements.html">학생 수상·합격 실적 <span aria-hidden="true">→</span></a></div>
+      <div class="raon-card-grid">
+        <article>
+          <img class="raon-card-image" src="assets/teach-real-3.png" width="1448" height="1086" alt="과학 주제를 친구들 앞에서 설명하는 학생">
+          <div class="raon-card-body"><h3>영재교육원</h3><p>심화 과제를 풀며 자신의 풀이 과정과 근거를 설명하는 연습을 합니다.</p><a class="raon-course-link" href="gifted.html" aria-label="영재교육원 과정 보기">과정 보기 <span aria-hidden="true">→</span></a></div>
+        </article>
+        <article>
+          <img class="raon-card-image" src="assets/teach-real-2.png" width="1448" height="1086" alt="작은 모형 자동차를 함께 조립하는 학생들">
+          <div class="raon-card-body"><h3>발명대회</h3><p>생활 속 문제를 찾아 아이디어를 설계하고, 작품 제작과 발표까지 준비합니다.</p><a class="raon-course-link" href="invention.html" aria-label="발명대회 과정 보기">과정 보기 <span aria-hidden="true">→</span></a></div>
+        </article>
+        <article>
+          <img class="raon-card-image" src="assets/teach-real-1.png" width="1448" height="1086" alt="실험 도구와 분자 모형으로 탐구하는 학생들">
+          <div class="raon-card-body"><h3>과학전람회·탐구</h3><p>탐구 질문을 정해 실험하고 결과를 분석해 보고서와 발표로 정리합니다.</p><a class="raon-course-link" href="fair.html" aria-label="과학전람회·탐구 과정 보기">과정 보기 <span aria-hidden="true">→</span></a></div>
+        </article>
       </div>
-
-      
-<div class="panel reveal">
-  <h2 class="panel-title">라온창의과학 학생들의 빛나는 성과</h2>
-  <div class="stat-row">
-    <div class="stat-item"><div class="stat-emoji">💡</div><div class="stat-text"><strong>발명대회</strong><span>교내·교육청·전국 단계</span></div></div>
-    <div class="stat-item"><div class="stat-emoji">🧪</div><div class="stat-text"><strong>과학전람회</strong><span>예선·본선 수상</span></div></div>
-    <div class="stat-item"><div class="stat-emoji">🎓</div><div class="stat-text"><strong>영재교육원</strong><span>교육청·대학부설 합격</span></div></div>
-    <div class="stat-item"><div class="stat-emoji">🏆</div><div class="stat-text"><strong>창의사고력대회</strong><span>전국대회 수상</span></div></div>
-    <div class="stat-item"><div class="stat-emoji">📅</div><div class="stat-text"><strong>2024–2026</strong><span>전체 성과 기록</span></div></div>
-  </div>
-  <div class="home-achievement-link"><a class="btn btn-primary" href="achievements.html">수상·합격 실적 전체 보기</a></div>
-</div>
-<div class="panel reveal">
-        <h2 class="panel-title">라온창의과학은 이렇게 가르칩니다!</h2>
-        <div class="teach-grid">
-          <article class="teach-card">
-            <span class="image-label">수업 이미지 예시</span>
-            <img src="assets/teach-real-1.png" alt="탐구와 실험 중심 수업 이미지">
-            <div class="teach-body">
-              <h3>탐구·실험 중심 수업</h3>
-              <p>직접 관찰하고 실험하며 개념을 눈으로 확인하고 손으로 익힙니다.</p>
-            </div>
-          </article>
-          <article class="teach-card">
-            <span class="image-label">수업 이미지 예시</span>
-            <img src="assets/teach-real-2.png" alt="창의적 문제 해결 이미지">
-            <div class="teach-body">
-              <h3>창의적 문제 해결</h3>
-              <p>전자·제작 활동을 통해 아이디어를 실제 결과물로 구현합니다.</p>
-            </div>
-          </article>
-          <article class="teach-card">
-            <span class="image-label">수업 이미지 예시</span>
-            <img src="assets/teach-real-3.png" alt="발표와 토론 수업 이미지">
-            <div class="teach-body">
-              <h3>발표·토론 수업</h3>
-              <p>탐구 결과와 자료를 바탕으로 발표하고 설명하는 힘을 키웁니다.</p>
-            </div>
-          </article>
-          <article class="teach-card">
-            <span class="image-label">수업 이미지 예시</span>
-            <img src="assets/teach-real-4.png" alt="1:1 맞춤 지도 이미지">
-            <div class="teach-body">
-              <h3>1:1 맞춤 지도</h3>
-              <p>학생의 수준과 목표를 바탕으로 1:1 맞춤 피드백을 제공합니다.</p>
-            </div>
-          </article>
-        </div>
-      </div>
-
-      <div class="cta-strip reveal">
-        <div class="cta-inner">
-          <div class="cta-copy">
-            <h2>과학이 재미있어지는 곳,<br><span>라온창의과학</span>에서 시작하세요!</h2>
-            <p>상담 및 방문 예약은 언제든 환영합니다.</p>
-          </div>
-          <a class="btn btn-orange" href="consulting.html">상담 문의하기</a>
-        </div>
-      </div>
+      <div class="raon-other" aria-label="다른 교육과정"><a href="science.html">초·중등 과학 →</a><a href="admissions.html">입시과학 →</a></div>
     </div>
   </section>
 </main>
@@ -197,7 +433,7 @@
 
 <section class="location-section" id="location">
   <div class="container">
-    <div class="location-card reveal">
+    <div class="location-card">
       <div class="location-info">
         <p class="section-kicker">LOCATION</p>
         <h2>라온창의과학<br>오시는 길</h2>
@@ -221,13 +457,20 @@
         </div>
       </div>
       <div class="map-wrap">
+        <details>
+        <summary>
+          <span class="map-route map-context">지하철 7호선</span>
+          <strong class="map-context">마들역 3번 출구</strong>
+          <span class="map-context">출구 바로 앞 다모아빌딩 302호</span>
+          <span class="raon-btn raon-primary">학원 위치 지도 펼치기</span>
+        </summary>
         <iframe
           title="라온창의과학 위치 지도"
           src="https://www.openstreetmap.org/export/embed.html?bbox=127.05480999999999%2C37.662839999999996%2C127.06121%2C37.66724&layer=mapnik&marker=37.66504%2C127.05801"
           loading="lazy"
           referrerpolicy="no-referrer-when-downgrade">
         </iframe>
-        <span class="map-badge">지도에서 위치 확인</span>
+        </details>
       </div>
     </div>
   </div>
