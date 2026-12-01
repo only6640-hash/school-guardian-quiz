@@ -344,6 +344,110 @@
   .raon-results .raon-scores div+div dd {font-size:23px}
   .raon-results .raon-scores div+div small {font-size:10px}
 }
+/* Academy homepage design */
+:root{--home-navy:#10274b;--home-ink:#142643;--home-orange:#ef691e;--home-paper:#fbf8f2;--home-line:#dce2e8}
+body{background:#fff;color:var(--home-ink)}
+.site-header{background:var(--home-navy)}
+.header-inner{min-height:76px}
+.desktop-nav a{font-weight:650}
+.desktop-nav .contact-link{background:#fff;color:var(--home-navy);border-color:#fff;border-radius:6px}
+.desktop-nav .contact-link:hover{background:#ffad73;color:var(--home-navy)}
+.raon-hero{background:var(--home-paper);padding:58px 0 0}
+.raon-hero-grid{grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);gap:34px 58px}
+.raon-intro{padding:10px 0}
+.raon-label{color:#984018;font-size:14px;letter-spacing:.025em;margin-bottom:19px}
+.raon-label span{width:27px;height:2px;background:var(--home-orange)}
+.raon-intro h1{color:var(--home-navy);font-size:clamp(42px,5.4vw,76px);line-height:1.09;letter-spacing:-.069em}
+.raon-lead{color:#213653;line-height:1.5;font-size:clamp(18px,1.8vw,25px)}
+.raon-copy{color:#47566b;line-height:1.75}
+.raon-grade{color:#47566b;font-size:13px}
+.raon-actions{gap:10px}
+.raon-actions .raon-primary,.raon-card-grid a.raon-course-link{background:#ff8849;color:#18213b;border:1px solid #c5531b;box-shadow:none}
+.raon-actions .raon-primary:hover,.raon-card-grid a.raon-course-link:hover{background:#ffad73;color:#18213b}
+.raon-outline{background:#fff;color:var(--home-navy);border:1px solid #b0bccb}
+.raon-main-art{min-height:385px;box-shadow:none;border-radius:4px 38px 4px 4px;outline:1px solid #152a4c20;border-bottom:5px solid var(--home-orange)}
+.raon-main-art img{object-position:center 55%}
+.raon-main-art figcaption{background:#10274bea}
+.raon-results{display:grid;grid-template-columns:minmax(190px,.73fr) minmax(0,1.55fr);padding:0;gap:0;overflow:hidden;background:var(--home-navy);border:0;border-radius:10px;box-shadow:none}
+.results-award-title{position:relative;isolation:isolate;display:flex;align-items:flex-end;overflow:hidden;margin:0;padding:25px 27px;min-height:182px;border-right:1px solid #ffffff32}
+.results-award-title::before,.results-award-title::after{content:"";position:absolute;z-index:-1;width:166px;height:63px;left:28px;top:37px;border:1px solid #ff9b64;border-radius:50%;transform:rotate(-27deg);opacity:.72}
+.results-award-title::after{transform:rotate(27deg)}
+.results-medal{display:none}
+.raon-results h2{color:white;font-size:clamp(18px,2vw,25px);max-width:12em;line-height:1.28;margin:0}
+.results-award-lines{padding:15px 24px}
+.results-award-row{display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,1fr);gap:12px;padding:10px 0;border-radius:0;background:transparent}
+.results-award-row:last-child{padding-bottom:10px}
+.results-award-row + .results-award-row{border-top:1px solid #ffffff32;margin-top:0}
+.raon-results .results-term{border:0;padding:0;font-size:15px;line-height:1.4}
+.raon-results .raon-scores{grid-template-columns:1fr .83fr;align-items:center;gap:8px}
+.raon-results .raon-scores div+div{padding-left:7px}
+.raon-results .raon-scores dt{color:#ffbf99;font-size:12px}
+.raon-results .raon-scores dd{color:#ff9b64;font-size:43px;letter-spacing:-.045em}
+.raon-results .raon-scores div+div dd{font-size:29px}
+.raon-results .raon-scores small{font-size:14px}
+.raon-inquiry{background:var(--home-paper);padding:16px 0 40px}
+.raon-inquiry-inner{border-bottom:0;border-top:1px solid #c9c3bc;padding:16px 0 0}
+.raon-phone,.mobile-bottom a[href^="tel:"]{background:#ffe3cd;border-color:#d97642;color:#6a2a0e}
+.raon-programs{background:#fff;border-color:#e6e4df;padding:57px 0 60px}
+.raon-section-head h2{color:var(--home-navy);font-size:clamp(25px,3.2vw,40px)}
+.raon-card-grid{gap:20px}
+.raon-card-grid article,.raon-card-grid article:nth-child(2){background:#fff;border:1px solid var(--home-line);border-radius:8px;box-shadow:none}
+.raon-card-grid article:hover,.raon-card-grid article:focus-within{background:#fff9f4;border-color:#c5531b}
+.raon-card-image{aspect-ratio:1.83}
+.raon-card-body{padding:19px 20px 21px}
+.raon-card-body p{margin-bottom:14px}
+.location-section{background:#eef2f7}
+.location-card{border-radius:8px}
+.map-wrap summary{background:#e2eaf5;color:var(--home-navy)}
+.map-wrap .map-route{background:#fff;color:var(--home-navy)}
+.footer{background:#fff}
+@media(max-width:900px){.raon-hero-grid{column-gap:27px}.raon-main-art{min-height:300px}.results-award-lines{padding-inline:15px}}
+@media(max-width:660px){
+  .header-inner{min-height:64px}
+  .raon-hero{padding:26px 0 0}
+  .raon-hero-grid{grid-template-columns:1fr;gap:17px}
+  .raon-intro{padding:0}
+  .raon-label{margin-bottom:10px}
+  .raon-intro h1{font-size:clamp(39px,11vw,57px);margin-bottom:12px}
+  .raon-lead{font-size:18px}
+  .raon-main-art{min-height:0;margin:0;border-radius:4px 25px 4px 4px}
+  .raon-main-art img{aspect-ratio:1.94}
+  .raon-results{display:block}
+  .results-award-title{min-height:54px;align-items:center;padding:12px 15px 12px 71px;border-right:0;border-bottom:1px solid #ffffff32}
+  .results-award-title::before,.results-award-title::after{width:42px;height:17px;left:15px;top:18px}
+  .raon-results h2{max-width:none;font-size:17px}
+  .results-award-lines{padding:0 13px}
+  .results-award-row{grid-template-columns:minmax(0,.95fr) minmax(0,1.24fr);gap:8px;padding:10px 0}
+  .raon-results .results-term{font-size:13px}
+  .raon-results .raon-scores dt{font-size:10px}
+  .raon-results .raon-scores dd{font-size:34px}
+  .raon-results .raon-scores div+div dd{font-size:23px}
+  .raon-results .raon-scores small{font-size:11px}
+  .raon-inquiry{padding:11px 0 25px}
+  .raon-programs{padding:31px 0 35px}
+  .raon-card-grid{gap:12px}
+  .raon-card-image{aspect-ratio:auto}
+  .raon-card-body{padding:12px}
+}
+/* Frame the first impression as one editorial panel. */
+.raon-hero-grid{position:relative}
+.raon-intro{align-self:stretch;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:29px 31px;background:var(--home-navy);border-radius:14px 4px 4px 4px}
+.raon-intro h1,.raon-lead{color:#fff}
+.raon-intro .raon-label{color:#ffc096}
+.raon-intro .raon-copy,.raon-intro .raon-grade{color:#dbe5f4}
+.raon-intro .raon-outline{background:transparent;border-color:#a5b5cc;color:#fff}
+.raon-intro .raon-outline:hover{background:#ffffff19}
+.raon-intro .desktop-break{display:none}
+.raon-hero-grid{column-gap:16px}
+.raon-programs{background:#f7f9fc}
+.raon-card-body{border-top:3px solid #e97a3d}
+.raon-card-grid article:nth-child(2) .raon-card-body{border-top-color:#295382}
+.raon-card-grid article:nth-child(3) .raon-card-body{border-top-color:#50728e}
+@media(max-width:660px){
+  .raon-intro{padding:22px 17px;border-radius:9px}
+  .raon-intro h1{font-size:clamp(35px,10vw,53px)}
+  .raon-card-body{border-top:0}
+}
 </style>
 <script>
 document.addEventListener("DOMContentLoaded", () => {
@@ -456,9 +560,9 @@ document.addEventListener("DOMContentLoaded", () => {
       </figure>
       <section class="raon-results" aria-labelledby="results-title">
         <div class="results-award-title">
-          <span class="results-medal" aria-hidden="true">★</span>
           <h2 id="results-title">라온 재원 중학생 과학 성적</h2>
         </div>
+        <div class="results-award-lines">
         <div class="results-award-row">
           <h3 class="results-term">2026년 2학기 중간고사</h3>
           <dl class="raon-scores">
@@ -472,6 +576,7 @@ document.addEventListener("DOMContentLoaded", () => {
             <div><dt>과학 100점</dt><dd>9<small>명</small></dd></div>
             <div><dt>과학 90점대</dt><dd>12<small>명</small></dd></div>
           </dl>
+        </div>
         </div>
       </section>
     </div>
