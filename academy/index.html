@@ -278,6 +278,27 @@
   .raon-inquiry-inner {padding:8px 0 14px}
   .raon-section-head h2::before {margin-bottom:7px}
 }
+.raon-results {display:block;padding:22px 28px}
+.results-award-title {display:flex;align-items:center;gap:11px;margin-bottom:12px}
+.results-medal {display:grid;place-items:center;flex:none;width:33px;height:33px;border-radius:50%;background:#ff8a16;color:#09275c;border:3px double #09275c;font-size:15px}
+.raon-results h2 {margin:0}
+.results-award-row {display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:18px;padding:11px 0;border-top:1px solid #ffffff50}
+.results-award-row:last-child {padding-bottom:0}
+.raon-results .results-term {margin:0;color:#fff;font-size:17px}
+.raon-results .raon-scores {margin:0;padding:0}
+.raon-results .raon-scores dd {font-size:42px}
+.raon-results .raon-scores small {font-size:16px}
+@media(max-width:660px){
+  .raon-results {padding:15px}
+  .results-award-title {gap:8px;margin-bottom:9px}
+  .results-medal {width:26px;height:26px;font-size:12px}
+  .results-award-row {grid-template-columns:minmax(0,1fr) minmax(0,1.16fr);gap:8px;padding:9px 0}
+  .raon-results .results-term {font-size:13px;line-height:1.5}
+  .raon-results .raon-scores dt {font-size:11px}
+  .raon-results .raon-scores dd {font-size:31px}
+  .raon-results .raon-scores small {font-size:12px;margin-left:2px}
+  .raon-results .raon-scores div+div {padding-left:8px}
+}
 </style>
 <script>
 document.addEventListener("DOMContentLoaded", () => {
@@ -389,14 +410,24 @@ document.addEventListener("DOMContentLoaded", () => {
         <img src="assets/teach-real-4.png" width="1448" height="1086" alt="과학 문제 풀이를 함께 살펴보는 학생과 선생님"><figcaption>수업 이미지 예시</figcaption>
       </figure>
       <section class="raon-results" aria-labelledby="results-title">
-        <div>
-        <p class="results-term">2026년 2학기 중간고사</p>
-        <h2 id="results-title">라온 재원 중학생 과학 성적</h2>
+        <div class="results-award-title">
+          <span class="results-medal" aria-hidden="true">★</span>
+          <h2 id="results-title">라온 재원 중학생 과학 성적</h2>
         </div>
-        <dl class="raon-scores">
-          <div><dt>과학 100점</dt><dd>11<small>명</small></dd></div>
-          <div><dt>과학 90점대</dt><dd>6<small>명</small></dd></div>
-        </dl>
+        <div class="results-award-row">
+          <h3 class="results-term">2026년 2학기 중간고사</h3>
+          <dl class="raon-scores">
+            <div><dt>과학 100점</dt><dd>11<small>명</small></dd></div>
+            <div><dt>과학 90점대</dt><dd>6<small>명</small></dd></div>
+          </dl>
+        </div>
+        <div class="results-award-row">
+          <h3 class="results-term">2026년 1학기 기말고사</h3>
+          <dl class="raon-scores">
+            <div><dt>과학 100점</dt><dd>9<small>명</small></dd></div>
+            <div><dt>과학 90점대</dt><dd>12<small>명</small></dd></div>
+          </dl>
+        </div>
       </section>
     </div>
   </section>
