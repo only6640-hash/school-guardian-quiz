@@ -299,6 +299,51 @@
   .raon-results .raon-scores small {font-size:12px;margin-left:2px}
   .raon-results .raon-scores div+div {padding-left:8px}
 }
+.raon-results {
+  padding:23px 30px 24px;
+  background:
+    radial-gradient(circle at 94% 12%,#214d95 0,transparent 43%),
+    linear-gradient(116deg,#0a2050,#123875);
+  border:1px solid #315493;
+  border-radius:15px;
+}
+.results-award-title {gap:19px;margin-bottom:15px}
+.results-medal {
+  width:68px;height:68px;border:0;font-size:35px;color:#572900;
+  background:linear-gradient(145deg,#ffe098,#ff9b1e 68%,#f48200);
+  box-shadow:inset 0 0 0 3px #ffbc53,inset 0 0 0 6px #98500d,0 5px 0 #a65210;
+  text-shadow:0 1px #ffe098;
+}
+.raon-results h2 {font-size:clamp(19px,2.2vw,29px);letter-spacing:-.04em}
+.results-award-row {
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,1fr);
+  border:0;border-radius:8px;padding:10px 20px;background:#ffffff0d
+}
+.results-award-row + .results-award-row {margin-top:7px}
+.results-award-row:last-child {padding-bottom:10px}
+.raon-results .results-term {font-size:17px;padding-left:12px;border-left:3px solid #ff982d}
+.raon-results .raon-scores {grid-template-columns:1.33fr 1fr;align-items:center;border:0}
+.raon-results .raon-scores div+div {border:0;padding-left:12px}
+.raon-results .raon-scores dt {color:#ffcc83}
+.raon-results .raon-scores dd {font-size:72px;color:#ffae45;line-height:.95}
+.raon-results .raon-scores small {font-size:20px}
+.raon-results .raon-scores div+div dt {color:#d4e4ec}
+.raon-results .raon-scores div+div dd {font-size:31px;color:#fff;letter-spacing:-.04em}
+.raon-results .raon-scores div+div small {font-size:13px}
+@media(max-width:660px){
+  .raon-results {padding:14px}
+  .results-award-title {gap:12px;margin-bottom:12px}
+  .results-medal {width:49px;height:49px;font-size:24px}
+  .results-award-row {grid-template-columns:minmax(0,.92fr) minmax(0,1.22fr);gap:8px;padding:8px}
+  .results-award-row:last-child {padding-bottom:8px}
+  .raon-results .results-term {font-size:13px;padding-left:7px}
+  .raon-results .raon-scores dt {font-size:10px}
+  .raon-results .raon-scores dd {font-size:51px}
+  .raon-results .raon-scores small {font-size:12px}
+  .raon-results .raon-scores div+div {padding-left:4px}
+  .raon-results .raon-scores div+div dd {font-size:23px}
+  .raon-results .raon-scores div+div small {font-size:10px}
+}
 </style>
 <script>
 document.addEventListener("DOMContentLoaded", () => {
